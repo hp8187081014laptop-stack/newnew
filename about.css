@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f3f3f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 30px 40px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    position: relative;
+}
+
+.avatar {
+    position: relative;
+}
+
+.avatar img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto;
+    border: 5px solid #f46a2f;
+}
+
+.gamer {
+    position: absolute;
+    top: 0;
+    right: -20px;
+    background: linear-gradient(90deg, #29abe2, #6f00ff);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+.stars {
+    margin: 20px 0 10px;
+    color: #ffcc00;
+    font-size: 20px;
+}
+
+.name {
+    font-size: 18px;
+    color: #1e1e1e;
+    font-weight: 600;
+}
+
+.info {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    background: linear-gradient(to right, #ff512f, #f09819);
+    padding: 10px 0;
+    border-radius: 12px;
+}
+
+.stat {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.stat img {
+    width: 22px;
+    height: 22px;
+}
